@@ -4,7 +4,7 @@
 
 Welcome to my portfolio of independent, practical privacy and compliance projects.
 
-I use fictional cases to demonstrate how I research regulatory requirements, assess facts and information gaps, make reasoned decisions, and translate those decisions into structured documentation and operational workflows. These are portfolio exercises, not commissioned client work or formally validated assessments.
+I use fictional cases and publicly available documentation to demonstrate how I research regulatory requirements, assess facts and information gaps, make reasoned decisions, and translate those decisions into structured documentation and operational workflows. These are portfolio exercises, not commissioned client work or formally validated assessments.
 
 ## Projects
 
@@ -32,6 +32,18 @@ The project includes a 12-stage **Operational Assessment & Decision Record** set
 
 Documents: fictional case study, assessment and decision record, and case tracker.
 
+### 03 — Veltrixa ApS: Vendor Security Assessment
+
+**Status: Portfolio assessment completed; further due diligence required**
+
+A public-source security and compliance assessment of Amazon Web Services (AWS) from the perspective of a fictional organisation evaluating a potential cloud infrastructure provider.
+
+The project includes 20 assessment questions, an evidence register, a structured scoring methodology and a vendor summary. It demonstrates evidence-based research, evaluation of documentation, identification of information gaps and communication of follow-up requirements. No independent control testing or final vendor approval was performed.
+
+**[Explore the Vendor Security Assessment project](./Vendor-Security-Assessment/)**
+
+Document: Excel assessment workbook with six worksheets.
+
 ## Approach and transparency
 
 - **Research and reasoning:** Distinguishing applicable legal requirements from suggested operational practice.
@@ -43,7 +55,7 @@ Documents: fictional case study, assessment and decision record, and case tracke
 
 ## Areas of interest
 
-GDPR compliance, data subject rights, privacy operations, DPIAs, privacy governance, and GRC.
+GDPR compliance, data subject rights, privacy operations, DPIAs, privacy governance, third-party risk management, security assurance, and GRC.
 
 ## Disclaimer
 
